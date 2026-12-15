@@ -1,0 +1,13 @@
+/* Twinlight frame: deep ink navy, warm cream type, gold and teal accents. */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#0a1020;color:#fff3d6;
+  font-family:Georgia,'Times New Roman',system-ui,sans-serif}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(1200px 600px at 50% 30%,#1b2a4d 0%,#0a1020 62%)}
+#stage{width:min(100vw,calc(100vh*1280/480));line-height:0}
+#game-canvas{display:block;width:100%;height:auto;cursor:crosshair;outline:none;
+  touch-action:none;user-select:none;-webkit-user-select:none;
+  box-shadow:0 18px 60px rgba(0,0,0,.55)}
+#game-canvas:focus-visible{outline:3px solid #ffd166;outline-offset:2px}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;
+  clip:rect(0 0 0 0);white-space:nowrap}
