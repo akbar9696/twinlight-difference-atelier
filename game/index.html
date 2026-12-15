@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twinlight Difference Atelier — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage" aria-label="Twinlight Difference Atelier spot the difference game">
+<canvas id="game-canvas" width="1280" height="480" tabindex="0"
+  aria-label="Two near identical pictures side by side. Click a difference on either picture to mark it."></canvas>
+<p id="screen-reader-status" class="visually-hidden" role="status" aria-live="polite"></p>
+<noscript><p>Twinlight Difference Atelier needs JavaScript to paint its two pictures.</p></noscript>
+</main>
+<script src="js/painting-helpers.js"></script>
+<script src="js/scenes-harbor-greenhouse.js"></script>
+<script src="js/scenes-market-observatory.js"></script>
+<script src="js/scenes-oasis-reef.js"></script>
+<script src="js/difference-engine.js"></script>
+<script src="js/campaign-progress.js"></script>
+<script src="js/audio-synth.js"></script>
+<script src="js/hud-and-overlays.js"></script>
+<script src="js/input-mouse-keyboard.js"></script>
+<script src="js/main-game-loop.js"></script>
+</body>
+</html>
